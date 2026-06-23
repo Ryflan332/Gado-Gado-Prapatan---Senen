@@ -1,0 +1,50 @@
+/* Custom Animations & Styles - style.css */
+
+/* Floating Animation untuk Hero Image */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+.floating {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Scroll Fade In Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Kustomisasi Scrollbar (Opsional untuk modern look) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+html.dark ::-webkit-scrollbar-track {
+    background: #111827; 
+}
+::-webkit-scrollbar-thumb {
+    background: #2E7D32; 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #1b4b1e; 
+}
+
+/* Active State untuk Filter Menu */
+.filter-btn.active {
+    background-color: #2E7D32;
+    color: white;
+}
+html.dark .filter-btn.active {
+    background-color: #2E7D32;
+    color: white;
+}
